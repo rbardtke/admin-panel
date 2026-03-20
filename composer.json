@@ -1,0 +1,21 @@
+{
+    "name": "ogamex/admin-panel",
+    "description": "Dedicated admin panel module for OGameX with dashboard, server settings, rules management and developer shortcuts.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "OGame\\Modules\\AdminPanel\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "OGame\\Modules\\AdminPanel\\AdminPanelServiceProvider"
+            ]
+        }
+    }
+}

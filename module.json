@@ -1,0 +1,8 @@
+{
+  "name": "Admin Panel",
+  "id": "admin-panel",
+  "description": "Dedicated admin panel with dashboard overview and full access to all server administration features.",
+  "version": "1.0.0",
+  "ogamex_core_min": "1.0.0",
+  "requires": []
+}
